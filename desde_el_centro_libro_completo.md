@@ -1,7 +1,7 @@
 # DESDE EL CENTRO
 ## Cábala, Energía y el Arte de Dejar de Explicarte
 
-**Por Daniel — Fundador de TokioAI**
+**Por Daniel — TokioAI Security Research Inc**
 
 ---
 

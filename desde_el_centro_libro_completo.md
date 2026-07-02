@@ -938,7 +938,7 @@ En la simulación de la vida, tu energía es tu recurso más valioso. Y cada exp
 
 Los jugadores expertos lo saben: no gastes recursos en batallas que no necesitás pelear. Guardá tu energía para los momentos decisivos. Para el boss fight. Para el nivel que realmente importa.
 
-La reunión con Cato es un boss fight. La propuesta a España es un boss fight. El momento de facturar por primera vez es un boss fight.
+Esa reunión es un boss fight. La propuesta esa también es un boss fight. El momento de facturar por primera vez es un boss fight...
 
 ¿Vas a llegar a esos momentos con tu energía llena o vaciada por mil explicaciones que nadie te pidió?
 
